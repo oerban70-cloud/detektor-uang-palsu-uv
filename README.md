@@ -14,7 +14,7 @@ di OLED: pendar kuat → LED hijau + "ASLI", pendar lemah → LED merah +
 buzzer + "CURIGA PALSU".
 
 Video penjelasan (60 detik):
-link menyusul setelah upload
+https://youtube.com/shorts/yyHI6IL7f0U
 
 ## Jujur soal batas alat ini
 
